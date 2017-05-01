@@ -1,4 +1,22 @@
-# To run docker-mopidy
+# mopidy in a docker container
+
+To install mopidy plus its various extensions can be quite a drag.
+Incompatible libraries and updates breaking setups can be avoided by containerising the app.
+This docker image gives you: 
+
+Mopidy
+Mopidy-ALSAMixer
+Mopidy-Yamaha
+Mopidy-Spotify
+Mopidy-Somafm
+Mopidy-Soundcloud
+Mopidy-BeetsLocal
+Mopidy-Mobile
+
+Build the image as described in the [README](https://github.com/rawdlite/docker-mopidy)
+
+
+By mapping the directories you can accommodate a local and a dockerized instance.
 
 docker run -d \
 --name mopidy \
