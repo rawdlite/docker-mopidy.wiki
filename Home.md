@@ -64,4 +64,4 @@ Any changes in the beets database will then be synchronized to the bigbeet repos
 
 if you already have a beets library to begin with, you can scan it with
 
-docker exec mopidy mopidy bigbeet scan
+`docker exec mopidy mopidy bigbeet scan`
