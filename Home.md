@@ -31,6 +31,9 @@ rawdlite/mopidy:bigbeet
 of course you need to adapt the directories according to your file system.
 The mapping of ~/.config/mopidy/mopidy-docker.conf allows for the container to run alongside an existing mopidy instance. Just edit the mpd and http port. And maybe the audio device.
 
+You can check your configuration with
+`docker exec mopidy mopidy config`
+
 [mopidy bigbeet](https://github.com/rawdlite/mopidy-bigbeet/wiki) uses a genre tree for browsing.
 
 For defining the genre tree 2 files are used.
