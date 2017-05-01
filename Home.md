@@ -57,7 +57,11 @@ and so on.
 to keep the bigbeet database in sync to the beets library, you need to point beets to my plugin.
 
 pluginpath:
+
 - /mopidy-bigbeet/beetsplug
-if you already have a beets library, you can scan it with
+
+Any changes in the beets database will then be synchronized to the bigbeet repository.
+
+if you already have a beets library to begin with, you can scan it with
 
 docker exec mopidy mopidy bigbeet scan
