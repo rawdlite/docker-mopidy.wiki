@@ -44,17 +44,21 @@ genres-tree.yaml defines the tree structure.
 i provided sample files to get you started, that can be copied with:
 
 ` docker exec mopidy setup.sh`
+
 it is probably best to reference these files also in the beets config:
 
-lastgenre:
-   canonical: ~/.local/share/mopidy/bigbeet/genres-tree.yaml
-   whitelist: ~/.local/share/mopidy/bigbeet/genres.txt
+` lastgenre:
+    canonical: ~/.local/share/mopidy/bigbeet/genres-tree.yaml
+    whitelist: ~/.local/share/mopidy/bigbeet/genres.txt`
+
+
 You can use beets inside the container like so:
 
 `docker exec mopidy beet ls Aphex Twin`
 and so on.
 
 to keep the bigbeet database in sync to the beets library, you need to point beets to the  bigbeet plugin.
+
 `pluginpath: [~/.local/share/mopidy/bigbeet/beetsplug/]
 
 plugins: web lyrics edit duplicates bigbeet copyartifacts lastgenre missing fuzzy ftintitle info`
