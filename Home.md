@@ -54,12 +54,16 @@ You can use beets inside the container like so:
 `docker exec mopidy beet ls Aphex Twin`
 and so on.
 
-to keep the bigbeet database in sync to the beets library, you need to point beets to my plugin.
+to keep the bigbeet database in sync to the beets library, you need to point beets to the  bigbeet plugin.
+`pluginpath: [~/.local/share/mopidy/bigbeet/beetsplug/]
 
-pluginpath:
+plugins: web lyrics edit duplicates bigbeet copyartifacts lastgenre missing fuzzy ftintitle info`
 
-- /mopidy-bigbeet/beetsplug
+You can check the active configuration being used by
 
+`docker exec beet config``
+
+This should already be set correctly in the docker.
 Any changes in the beets database will then be synchronized to the bigbeet repository.
 
 if you already have a beets library to begin with, you can scan it with
